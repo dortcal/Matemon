@@ -25,7 +25,15 @@
 <meta name="twitter:description" content="Juego de matemáticas para Primaria con criaturas, jefes y retos. Gratis en centros educativos.">
 <meta name="twitter:image" content="https://matemonstruos.pages.dev/og-image.jpg?v=2">
 <meta name="theme-color" content="#12063a">
-<style>:root{--ink:#1b1140;--ink2:#2a1a66;--lime:#b6ff3b;--pink:#ff3d9a;--cyan:#2de2ff;--yellow:#ffd23f;--orange:#ff7a3d;--violet:#9b6bff;--white:#fff;--panel:rgba(22,10,62,.82)}
+<style>/*
+ * MateMonstruos · Liga del Teide
+ * Copyright (c) 2026 David OZC. Todos los derechos reservados salvo lo indicado abajo.
+ * Obra bajo licencia Creative Commons Reconocimiento-NoComercial-SinObraDerivada 4.0
+ * Internacional (CC BY-NC-ND 4.0): https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es
+ * Se puede copiar y compartir con reconocimiento de autoría, sin uso comercial y sin
+ * modificaciones. Uso gratuito en centros educativos. Ver LICENSE.md.
+ */
+:root{--ink:#1b1140;--ink2:#2a1a66;--lime:#b6ff3b;--pink:#ff3d9a;--cyan:#2de2ff;--yellow:#ffd23f;--orange:#ff7a3d;--violet:#9b6bff;--white:#fff;--panel:rgba(22,10,62,.82)}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html{font-size:clamp(14px,1.55vmin + 7px,24px)}
 html,body{margin:0;height:100%;background:#12063a;color:#fff;overflow:hidden;touch-action:manipulation;-webkit-user-select:none;user-select:none}
@@ -477,7 +485,15 @@ sup{font-size:.6em;line-height:0}
   <div id="sr" class="sr" aria-live="assertive" role="status"></div>
 </div>
 <noscript>Este juego necesita JavaScript.</noscript>
-<script>/* MateMonstruos · motor de preguntas
+<script>/*
+ * MateMonstruos · Liga del Teide
+ * Copyright (c) 2026 David OZC. Todos los derechos reservados salvo lo indicado abajo.
+ * Obra bajo licencia Creative Commons Reconocimiento-NoComercial-SinObraDerivada 4.0
+ * Internacional (CC BY-NC-ND 4.0): https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es
+ * Se puede copiar y compartir con reconocimiento de autoría, sin uso comercial y sin
+ * modificaciones. Uso gratuito en centros educativos. Ver LICENSE.md.
+ */
+/* MateMonstruos · motor de preguntas
    Generadores paramétricos por categoría y ciclo. d = dificultad 0..1 dentro del ciclo. */
 (function (G) {
 'use strict';
@@ -1825,6 +1841,14 @@ G.Q = {
 };
 })(typeof window !== 'undefined' ? window : globalThis);
 
+/*
+ * MateMonstruos · Liga del Teide
+ * Copyright (c) 2026 David OZC. Todos los derechos reservados salvo lo indicado abajo.
+ * Obra bajo licencia Creative Commons Reconocimiento-NoComercial-SinObraDerivada 4.0
+ * Internacional (CC BY-NC-ND 4.0): https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es
+ * Se puede copiar y compartir con reconocimiento de autoría, sin uso comercial y sin
+ * modificaciones. Uso gratuito en centros educativos. Ver LICENSE.md.
+ */
 /* MateMonstruos · generador de criaturas originales en SVG
    Todas las criaturas se dibujan por código (no hay personajes de terceros). */
 (function (G) {
@@ -2081,6 +2105,14 @@ function egg(el, o) {
 G.Creature = { make, byId, roster: ROSTER, svg, egg, ELEM, rng, mix };
 })(typeof window !== 'undefined' ? window : globalThis);
 
+/*
+ * MateMonstruos · Liga del Teide
+ * Copyright (c) 2026 David OZC. Todos los derechos reservados salvo lo indicado abajo.
+ * Obra bajo licencia Creative Commons Reconocimiento-NoComercial-SinObraDerivada 4.0
+ * Internacional (CC BY-NC-ND 4.0): https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es
+ * Se puede copiar y compartir con reconocimiento de autoría, sin uso comercial y sin
+ * modificaciones. Uso gratuito en centros educativos. Ver LICENSE.md.
+ */
 /* MateMonstruos · audio sintetizado (WebAudio). Sin archivos externos. */
 (function (G) {
 'use strict';
@@ -2207,6 +2239,14 @@ function duck(on) { if (musicG) musicG.gain.setTargetAtTime(on ? .06 : .22, ctx.
 G.MMAudio = { init, sfx, startMusic, stopMusic, setMuted, isMuted: () => muted, duck };
 })(typeof window !== 'undefined' ? window : globalThis);
 
+/*
+ * MateMonstruos · Liga del Teide
+ * Copyright (c) 2026 David OZC. Todos los derechos reservados salvo lo indicado abajo.
+ * Obra bajo licencia Creative Commons Reconocimiento-NoComercial-SinObraDerivada 4.0
+ * Internacional (CC BY-NC-ND 4.0): https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es
+ * Se puede copiar y compartir con reconocimiento de autoría, sin uso comercial y sin
+ * modificaciones. Uso gratuito en centros educativos. Ver LICENSE.md.
+ */
 /* MateMonstruos · fondos por mundo y partículas */
 (function (G) {
 'use strict';
@@ -2310,6 +2350,14 @@ function loop(t) {
 G.FX = { init, setWorld, burst, confetti, SCENES };
 })(window);
 
+/*
+ * MateMonstruos · Liga del Teide
+ * Copyright (c) 2026 David OZC. Todos los derechos reservados salvo lo indicado abajo.
+ * Obra bajo licencia Creative Commons Reconocimiento-NoComercial-SinObraDerivada 4.0
+ * Internacional (CC BY-NC-ND 4.0): https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es
+ * Se puede copiar y compartir con reconocimiento de autoría, sin uso comercial y sin
+ * modificaciones. Uso gratuito en centros educativos. Ver LICENSE.md.
+ */
 /* MateMonstruos · lógica de juego y pantallas */
 (function () {
 'use strict';

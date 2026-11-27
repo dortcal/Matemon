@@ -1,3 +1,11 @@
+/*
+ * MateMonstruos · Liga del Teide
+ * Copyright (c) 2026 David OZC. Todos los derechos reservados salvo lo indicado abajo.
+ * Obra bajo licencia Creative Commons Reconocimiento-NoComercial-SinObraDerivada 4.0
+ * Internacional (CC BY-NC-ND 4.0): https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es
+ * Se puede copiar y compartir con reconocimiento de autoría, sin uso comercial y sin
+ * modificaciones. Uso gratuito en centros educativos. Ver LICENSE.md.
+ */
 /* MateMonstruos · fondos por mundo y partículas */
 (function (G) {
 'use strict';
